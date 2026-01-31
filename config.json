@@ -1,0 +1,43 @@
+{
+  "inputFolder": "texts/en/songs",
+  "translitFolder": "texts/ua-in/songs",
+  "outputFolder": "texts/ua-out/songs",
+  "outputPartsFolder": "texts/ua-out/parts",
+  "outputPartsFixedFolder": "texts/ua-out/parts-fixed-words",
+  "outputPartsFixedSymbolsFolder": "texts/ua-out/parts-fixed-words-symbols",
+  "outputPartsFixedGrammarFolder": "texts/ua-out/parts-fixed-grammar",
+  "outputPartsFixedGrammarGeminiFolder": "texts/ua-out/parts-fixed-grammar-gemini",
+  "extractNamesOutputFolder": "texts/ua-all-words",
+  "extractVocabularyOutputFolder": "texts/ua-vocabluary",
+  "fixWordsDictFile": "texts/ua-all-words/all_words_edited.txt",
+  "role": "rules/role.md",
+  "roleExtractNames": "rules/role_extract_names.md",
+  "roleExtractVocabulary": "rules/role_extract_vocabluary.md",
+  "roleFixGrammar": "rules/role_fix_grammar.md",
+  "rulesStyle": "rules/style_rules.md",
+  "rulesTranslit": "rules/transliteration_rules.md",
+  "promptTemplate": "prompts/prompt.txt",
+  "promptTemplateV2": "prompts/prompt-v2.txt",
+  "promptExtractNames": "prompts/prompt-extact-names.txt",
+  "promptExtractVocabulary": "prompts/prompt-extract-vocabulary.txt",
+  "promptGrammar": "prompts/prompt-grammar.txt",
+  "model": "gpt-5.1",
+  "geminiModel": "gemini-2.5-pro",
+  "cacheFolder": "cache",
+  "extractNamesCacheFolder": "cache-extract-names",
+  "extractVocabularyCacheFolder": "cache-extract-vocabulary",
+  "debug": true,
+  "pricing": {
+    "gpt-5.2":         { "in": 0.00000175, "out": 0.00001400, "cached": 0.000000175 },
+    "gpt-5.1":         { "in": 0.00000125, "out": 0.00001000, "cached": 0.000000125 },
+    "gpt-5.1-mini":    { "in": 0.00000025, "out": 0.00000200 },
+    "gpt-4.1":         { "in": 0.00000060, "out": 0.00000240 },
+    "gpt-4.1-mini":    { "in": 0.00000015, "out": 0.00000060 },
+    "gpt-4o":          { "in": 0.00000030, "out": 0.00000100 },
+    "gemini-2.5-pro": { 
+      "in": 0.00000125, 
+      "out": 0.00000500, 
+      "cached": 0.00000031 
+    }
+  }  
+}

@@ -1,0 +1,24 @@
+{
+  "name": "ai-translate",
+  "version": "1.0.0",
+  "description": "AI-powered translation tool for complex texts using OpenAI API",
+  "type": "module",
+  "main": "translate.js",
+  "scripts": {
+    "translate": "node translate.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "translation",
+    "openai",
+    "ai"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/genai": "^1.37.0",
+    "dotenv": "^16.4.5",
+    "js-yaml": "^4.1.1",
+    "openai": "^4.70.0"
+  }
+}
